@@ -1,0 +1,15 @@
+# Build output
+target/
+
+# Environment — contains secrets, never commit
+.env
+.env.*
+!.env.example
+
+# SQLite (not used in production — app uses PostgreSQL)
+*.db
+*.db-shm
+*.db-wal
+
+# macOS
+.DS_Store
